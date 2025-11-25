@@ -1,0 +1,65 @@
+📊 Vrinda Store Annual Sales Report – Excel Data Analysis
+
+📌 Project Overview
+This project is an end-to-end Excel data analysis for Vrinda Store.
+The goal is to create an Annual Sales Dashboard that helps the business understand customer behavior, sales trends, and performance across different channels.
+
+🎯 Objective
+Vrinda Store wants to understand:
+Sales trends across months
+Orders vs Sales pattern
+Who buys more → Men vs Women
+Age group purchase behavior
+Order status (Delivered, Cancelled, Returned, Refunded)
+Top-performing states
+Sales channels like Amazon, Flipkart, Myntra, etc.
+So they can increase sales in the upcoming year.
+
+
+🛠 Tools Used
+Microsoft Excel
+Data Cleaning
+Pivot Tables
+Pivot Charts
+Slicers
+Dashboard Creation
+
+
+📂 What I Did
+1️⃣ Data Cleaning
+Removed duplicates
+
+Corrected inconsistent formatting
+
+Standardized dates, categories, and entries
+
+2️⃣ Data Processing
+Added helper columns
+Grouped age categories
+Organized data for pivot tables
+
+3️⃣ Data Analysis
+Created pivot tables for:
+Sales vs Orders
+Sales by Gender
+Order Status
+Age Group + Gender
+State-wise performance
+Channel-wise contribution
+
+4️⃣ Data Visualization
+Built an interactive dashboard using:
+Column charts
+Line charts
+Donut charts
+Pie charts
+Bar graphs
+Slicers
+
+📊 Key Insights:
+Women buyers contribute the highest sales (~64%)
+Adults (30–49 years) purchase the most
+Amazon, Flipkart & Myntra are the best-performing channels
+Maharashtra & Karnataka generate high revenue
+Delivered orders are the highest among all statuses
+Peak months: March and June
